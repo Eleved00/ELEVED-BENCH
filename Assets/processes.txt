@@ -1,0 +1,933 @@
+.Battle.net	1	
+1Password	1	
+32bit mpc	1	
+3DMark	1	
+3DMarkTimeSpy	0	3DMarkTimeSpy Extreme
+4KCaptureUtility	1	
+AC2-Win64-Shipping	0	Assetto Corsa Competizione
+AC3SP	0	Assassin's Creed III
+AcCoreConsole	1	
+aces	0	War Thunder
+ACIII	0	Assassin's Creed III
+ACMirage	0	Assassin's Creed Mirage
+ACOdyssey	0	Assassin's Creed Odyssey
+ACOrigins	0	Assassin's Creed Origins
+ACShadows	0	Assassin's Creed Shadows
+Action	1	
+ACValhalla	0	Assassin's Creed Valhalla
+AdCefWebBrowser	1	
+AdCefWebBrowser_dpiAware	1	
+Adobe Premiere Pro	1	
+afop	0	Avatar: Frontiers of Pandora
+age3y	0	Age of Empires III
+AimLab_tb	1	
+alan_wakes_american_nightmare	0	Alan Wake's American Nightmare
+AlanWake	0	Alan Wake
+AlanWake2	0	Alan Wake 2
+Allegiance	0	Allegiance
+AloneInTheDark-Win64-Shipping	0	Alone In The Dark
+ALOTInstaller	1	
+altitude	0	Alltitude
+Amazon Games UI	1	
+Amazon Music	1	
+AMD Ryzen Master	1	
+AMDRSSrcExt	1	
+Amnesia	0	Amnesia: The Dark Descent
+AmneziaVPN	1	
+AMS2AVX	0	Automobilista 2 (AVX)
+Anno117	0	Anno 117: Pax Romana
+Anno1404	0	Anno 1404 History Edition
+Anno1800	0	Anno 1800
+anno5	0	Anno 2070
+AoK HD	0	 Age of Empires II
+AoMRT_s	0	Age of Mythology Retold
+Aperion-Win64-Shipping	0	Godfall
+APlagueTaleInnocence_x64	0	A Plague Tale: Innocence
+APlagueTaleRequiem_x64	0	A Plague Tale: Requiem
+ApplicationFrameHost	1	
+Application-x64	0	Banished
+APT2_WinStore.x64.Submission	0	A Plague Tale: Requiem
+ArcControl	1	
+Arduino IDE	1	
+arma2	0	Arma 2
+ArmA2OA	0	ArmA 2: Operation Arrowhead
+arma3	0	ArmA 3
+arma3_x64	0	Arma 3
+armoredwarfare	0	Armored Warfare
+ArmouryCrate	1	
+ASC-Win64-Shipping	0	Jusant
+Ashes_DX11	0	Ashes of the Singularity
+Ashes_DX12	0	Ashes of the Singularity
+AssettoCorsa	0	Assetto Corsa
+AssistenteCertificadoDigital	1	
+AstronautsGame-Win64-Shipping	0	The Vanishing of Ethan Carter
+AsusMyASUS	1	
+Atilla	0	Total War: Attila
+Atomfall_dx12	0	Atomfall
+AtomicHeart-Win64-Shipping	0	Atomic Heart
+Audials	1	
+audiosurf	0	Audiosurf
+audiosurf2	0	Audiosurf 2
+AudioSync	1	
+Aura Wallpaper Service	1	
+Aurora	1	
+AusweisApp2	1	
+auth	1	
+Avira.Spotlight.UI.Application	1	
+Avowed-Win64-Shipping	0	Avowed
+avpui	1	
+Awesomenauts	0	Awesomenauts
+b1-Win64-Shipping	0	Black Myth: Wukong
+backgroundTaskHost	1	
+balenaEtcher	1	
+bambu-studio	1	
+Banishers-Win64-Shipping	0	Banishers: Ghosts of New Eden
+BasemarkGPU	1	
+Bastion	0	Bastion
+Bates-Win64-Shipping	0	Until Dawn Remake
+BatmanAK	0	Batman Arkham Knight
+Battle.net	1	
+battlefront	0	Star Wars: Battlefront (2004)
+battlefrontii	0	Star Wars: Battlefront II (2005)
+BeamNG.drive.x64	0	BeamNG.drive
+Beckhoff.TwinCAT.EmbeddedBrowser	1	
+Besiege	0	Besiege
+BethesdaNetLauncher	1	
+bf1	0	Battlefield 1
+BF2	0	Battlefield 2
+BF2042	0	Battlefield 2042
+bf3	0	Battlefield 3
+bf4	0	Battlefield 4
+bf6	0	Battlefield 6
+BFBC2Game	0	Battlefield: Bad Company 2
+bfh	0	Battlefield Hardline
+bfv	0	Battlefield V
+bg3	0	Baldur's Gate 3
+bg3_dx11	0	Baldur's Gate 3
+Binding_of_Isaac	0	The Binding of Isaac
+Biomutant-Win64-Shipping	0	Biomutant
+Bioshock	0	Bioshock
+Bioshock2	0	BioShock II
+BioShockInfinite	0	BioShock Infinite
+Bitwarden	1	
+BlackDesert64	0	Black Desert Online
+BlackDesertLauncher	1	
+BlackOps3	0	Call of Duty: Black Ops 3
+BlackOps4	0	Call of Duty: Black Ops 4
+BlackOpsColdWar	0	Call of Duty: Black Ops Cold War
+BlackOpsMP	0	Call of Duty: Black Ops
+Blend	1	Microsoft Blend
+BNSR	0	Blade & Soul
+Borderlands	0	Borderlands
+Borderlands2	0	Borderlands 2
+Borderlands3	0	Borderlands 3
+Borderlands4	0	Borderlands 4
+brave	1	
+BrightMemory_EP1-Win64-Shipping	0	Bright Memory
+BrightMemoryInfinite-Win64-Shipping	0	Bright Memory: Infinite
+Brothers	0	Brothers: A Tale of Two Sons
+Brothers-Win64-Shipping	0	Brothers: A Tale of Two Sons Remake
+BsgLauncher	1	
+Builder's Journey	0	Lego Builder's Journey
+cabal2main	0	Cabal 2
+CabalMain	0	Cabal Online
+Calculator	1	
+CalculatorApp	1	
+CapFrameX	1	
+CCleaner64	1	
+CefSharp.BrowserSubprocess	1	
+CEPHtmlEngine	1	
+ChatGPT	1	
+ChernobylGame-Win64-Shipping	0	Chernobylite
+chrome	1	
+Chronos-Win64-Shipping	0	Life is Strange: Double Exposure
+Cinebench	1	
+Cinema 4D	1	
+Cities	0	Cities: Skylines
+Cities2	0	Cities Skylines 2
+CitySample	0	UE City Sample
+CivilizationBE_Mantle	0	Civilization Beyond Earth
+CivilizationV_DX11	0	Civilization V
+ck3	0	Crusader Kings III
+ClientG	0	Command & Conquer Remastered
+cod	0	Call of Duty: Modern Warfare 2
+cod23-cod	0	COD Warzone
+Code	1	Visual Studio Code
+Code - Insiders	1	
+CoDWaw	0	Call of Duty: World at War
+comet	1	
+Commandos-Win64-Shipping	0	Commandos Origins
+commsapps	1	
+Content Manager	1	
+Control_DX11	0	Control (DX11)
+Control_DX12	0	Control (DX12)
+Cookie Clicker	1	
+Cortana	1	
+cossacks	0	Cossacks 3
+cp2TreasuresOfMontezuma3	1	
+CPUDoc	1	
+CrashReportClient	1	
+Creative Cloud UI Helper	1	
+CredentialUIBroker	1	
+Cronos-Win64-Shipping	0	Cronos: The New Dawn
+crs-video	1	
+CRYENGINE Launcher	1	
+CRYENGINE_Launcher	1	
+Crysis	0	Crysis
+Crysis2	0	Crysis 2
+Crysis3	0	Crysis 3
+Crysis3Remastered	0	Crysis 3 Remastered
+Crysis64	0	Crysis
+CrysisRemastered	0	Crysis Remastered
+cs2	0	Counter Strike 2
+csgo	0	Counter Strike: Global Offensive
+csrss	1	
+Cura	1	
+Cursor	1	
+Cyberpunk2077	0	Cyberpunk 2077
+D2R	0	Diablo II Resurrected
+D4X	0	Dune: Spice Wars
+daorigins	0	Dragon Age: Origins
+Darksiders2	0	Darksiders 2
+DarksidersPC	0	Darksiders
+DarkSoulsII	0	Dark Souls II
+Dashboard	1	
+DATA	0	Dark Souls
+DataExchangeHost	1	
+DaysGone	0	Days Gone
+DayZ_x64	0	DayZ
+DCv2	1	
+DD2	0	Dragon's Dogma 2
+DeadIslandGame	0	Dead Island
+DeadIslandGame_x86_rwdi	0	Dead Island Riptide
+DeadIsland-Win64-Shipping	0	Dead Island 2
+deadspace2	0	Dead Space 2
+DeltaForceClient-Win64-Shipping	0	Delta Force: Hawk Ops
+DesktopOverlayHost	1	
+destiny2	0	Destiny 2
+devenv	1	
+DeviMayCry4	0	Devil May Cry 4
+DH-Win64-Shipping	0	Destroy All Humans!
+diablo	0	Diablo
+digikam	1	
+dirt2_game	0	DiRT 2
+dirt3_game	0	Dirt 3
+DIRT5	0	Dirt 5
+Discord	1	
+DiscordCanary	1	
+DiscordPTB	1	
+Discovery	0	The Finals
+Display Driver Uninstaller	1	
+DisplayWidgetCenter	1	
+dllhost	1	
+DMC-DevilMayCry	0	DmC Devil May Cry
+Docker Desktop	1	
+DOOMEternalx64vk	0	Doom Eternal
+DOOMTheDarkAges	0	Doom: The Dark Ages
+DOOMx64	0	Doom (OGL)
+DOOMx64vk	0	Doom (Vulkan)
+dota2	0	DOTA 2
+DPM	1	
+Dragon	1	
+Dragon Age The Veilguard	0	Dragon Age: The Veilguard
+DragonAge2	0	Dragon Age II
+DragonAgeInquisition	0	Dragon Age: Inquisition
+DRE Launcher	1	
+DriverInformation	1	
+Dropbox	1	
+drt	0	Dirt Rally
+ds	0	Death Stranding
+DSX	1	
+DukeForever	0	Duke Nukem Forever
+DuneSandbox-Win64-Shipping	0	Dune: Awakening
+Dungeons3Bin	0	Dungeons 3
+DungeonSouls	0	Dungeon Souls
+Duplicate Cleaner 5	1	
+dwm	1	
+dxhr	0	Deus Ex: Human Revolution
+DXHRDC	0	Deus Ex: Human Revolution - Director's Cut
+DXMD	0	Deus Ex: Mankind Divided
+DyingLightGame_TheBeast_x64_rwdi	0	Dying Light The Beast
+DyingLightGame_x64_rwdi	0	Dying Light 2
+EACefSubProcess	1	
+EADesktop	1	
+ed6_win	0	The Legend of Heroes: Trails in the Sky
+ed8_3_PC	0	The Legend of Heroes: Trails of Cold Steel III
+EdgeOfEternity	0	Edge of Eternity
+EDLaunch	1	
+eldenring	0	Elden Ring
+Electorrent	1	
+electron-overlays	1	
+ELEX	0	ELEX
+EliteDangerous32	0	Elite Dangerous
+Empire	0	Empire: Total War
+Empire-Win64-Shipping	0	Empire of the Ants
+Endeavor-Win64-Shipping	0	Aliens: Fireteam Elite
+Engine	0	F.E.A.R.
+enshrouded	0	Enshrouded
+EoCApp	0	Divinity - Original Sin
+EpicGamesLauncher	1	
+EpicOnlineServicesUIHelper	1	
+EpicWebHelper	1	
+EPMUI	1	
+eqgame	0	EverQuest
+ES2-Win64-Shipping	0	Everspace 2
+EscapeFromTarkov	0	Escape from Tarkov
+eso64	0	The Elder Scrolls Online
+EthanCarter-Win64-Shipping	0	The Vanishing of Ethan Carter Redux
+Evernote	1	
+EXCEL.EXE	1	
+exefile	0	Eve Online
+explorer	1	
+F1_2019	0	F1 2019
+F1_2019_dx12	0	F1 2019 (DX12)
+F1_2020_dx12	0	F1 2020
+F1_2021_dx12	0	F1 2021
+F1_22	0	F1 2022
+F1_23	0	F1 23
+F1_24	0	F1 24
+F1_25	0	F1 25
+fable	0	Fable: The Lost Chapters
+FactoryGameSteam-Win64-Shipping	0	Satisfactory
+fallout3	0	Fallout 3
+Fallout4	0	Fallout 4
+FalloutNV	0	Fallout New Vegas
+FanaLab	1	
+FanControl	1	
+FarCry2	0	Far Cry 2
+farcry3	0	Far Cry 3
+FarCry5	0	Far Cry 5
+FarCry6	0	Far Cry 6
+FarCryNewDawn	0	Far Cry New Dawn
+FarmingSimulator2022Game	0	Farming Simulator 22
+FBCFirebreak	0	FBC: Firebreak
+fdm	1	
+FEAR2	0	F.E.A.R. 2: Project Origin
+FF9	0	Final Fantasy IX
+FFXII_TZA	0	Final Fantasy XII The Zodiac Age
+ffxiiiimg	0	Final Fantasy XIII
+ffxiv	0	Final Fantasy XIV
+ffxiv_dx11	0	Final Fantasy XIV
+ffxivlauncher	1	
+ffxv	0	Final Fantasy XV
+ffxv_s	0	Final Fantasy XV
+ffxvi	0	Final Fantasy XVI
+firefox	1	
+FL64	1	
+FlagAC4BFSP	0	Assassin's Creed IV: Black Flag
+Fleet	1	
+FlightDashboard	1	
+FlightSimulator	0	Microsoft Flight Simulator
+fork	1	Fork Git Client
+FORSPOKEN	0	Forspoken
+FortniteClient-Win64-Shipping	0	Fortnite
+FortniteClient-Win64-Shipping_EAC_EOS	1	
+forza_gaming.desktop.x64_release_final	0	Forza Motorsport
+ForzaHorizon5	0	Forza Horizon 5
+FPilot	1	
+FragPunk	0	FragPunk
+Frontiers-Win64-Shipping	0	Torchlight III
+Frostpunk	0	Frostpunk
+Frostpunk2-Win64-Shipping	0	Frostpunk 2
+FrostyModManager	1	
+FTLGame	0	FTL: Faster Than Light
+furmark	1	
+FurMark_GUI	1	
+FurMark_ROG_Edition_x64	1	
+Fusion360	1	Autodesk Fusion 360
+GalaxyClient Helper	1	
+GalaxyClient_Helper	1	
+Game_f_x64_EOS	0	Alan Wake Remastered
+GameBar	1	
+Gamebar_Widget	1	
+GameLauncher	0	Neon Noir
+GameTurbo	1	
+GCC	1	
+GearGame	0	Gears of War 4
+Gears5	0	Gears 5
+GenshinImpact	0	Genshin Impact
+Gestor de Pedidos	1	
+GhostOfTsushima	0	Ghost of Tsushima
+Ghostrunner2-Win64-Shipping	0	Ghostrunner 2
+Ghostrunner-Win64-Shipping	0	Ghostrunner
+GitHubDesktop	1	
+gitkraken	1	
+G-Menu	1	
+GoogleDriveFS	1	
+gotg	0	Marvel's Guardians of the Galaxy
+GothamKnights	0	Gotham Knights
+GothamKnights-Win64-Shipping	0	Gotham Knights
+GoW	0	God of War
+GoWR	0	God of War Ragnarök
+gpushark_x64	1	
+GPU-Z.2.30.0	1	
+GRB	0	Ghost Recon Breakpoint
+GRB_vulkan	0	Ghost Recon Breakpoint (Vulkan)
+Grid_dx12	0	Grid 2019 (DX12)
+GridLegends	0	Grid Legends
+GRW	0	Ghost Recon Wildlands
+GTA5	0	Grand Theft Auto 5
+GTAIV	0	Grand Theft Auto 4
+Gw	0	Guild Wars
+Gw2-64	0	Guild Wars 2
+GWT	0	Ghostwire: Tokyo (DX12)
+HaloInfinite	0	Halo Infinite
+HandBrake	1	
+Hearthstone	0	Hearthstone
+HearthstoneDeckTracker	1	
+Hellblade2-Win64-Shipping	0	Senuas Saga Hellblade 2
+helldivers2	0	Helldivers 2
+HeroesOfTheStorm	0	Heroes of the Storm
+HeroesOfTheStorm_x64	0	Heroes of the Storm
+HITMAN	0	Hitman
+HITMAN2	0	Hitman 2
+HITMAN3	0	Hitman 3
+hl2	0	Team Fortress 2
+hl2P	0	Portal
+hl2TF	0	Team Fortress 2
+HLL-Win64-Shipping	0	Hell Let Loose
+HMA	0	Hitman Absolution
+HogwartsLegacy	0	Hogwarts Legacy
+Homeworld3	0	Homeworld 3
+Hon	0	Heroes of Newerth
+HorizonForbiddenWest	0	Horizon Forbidden West
+HorizonZeroDawn	0	Horizon Zero Dawn
+HuntGame	0	Hunt Showdown
+HWiNFO64	1	
+HxAccounts	1	
+HxOutlook	1	
+Hyperscape	0	Hyper Scape
+HYPHelper	1	
+Icarus-Win64-Shipping	0	Icarus
+iCUE	1	
+ImmortalsOfAveum-Win64-Shipping	0	Immortals of Aveum
+IndianaEpicGameStore-Win64-Shipping	0	The Outer Worlds
+Indirect	1	
+InstallerGui	1	
+Insurgency	0	Insurgency
+IntelGraphicsSoftware	1	
+iOverlay	1	
+iPitting.LiveCompanion	1	
+iRacingSim64DX11	0	iRacing
+iRacingUI	1	
+IronHarvest	0	Iron Harvest
+isaac-ng	0	The Binding of Isaac Rebirth
+iw3mp	0	Call of Duty 4: Modern Warfare
+iw3sp	0	Call of Duty 4: Modern Warfare
+iw4mp	0	Call of Duty: Modern Warfare 2
+iw5mp	0	Call of Duty: Modern Warfare 3
+iw6mp64_ship	0	Call of Duty: Ghosts
+iw7_ship	0	Call of Duty: Infinite Warfare
+JA3	0	Jagged Alliance 3
+javaw	0	Minecraft
+JediSurvivor	0	Star Wars Jedi: Survivor
+jetbrains-toolbox	1	
+JustCause	0	Just Cause
+JustCause2	0	Just Cause 2
+JWE2	0	Jurassic World Evolution 2
+kdeconnect-app	1	
+Kena-Win64-Shipping	0	Kena: Bridge of Spirits
+KFGame	0	Killing Floor 2
+KillingFloor	0	Killing Floor
+KingdomCome	0	Kingdom Come: Deliverance 2
+Koalageddon	1	
+kodi	1	
+ksdeui	1	
+KSP	0	Kerbal Space Program
+LANoire	0	L.A. Noire
+LariLauncher	1	
+LaunchBox	1	
+launcher	1	
+LayersOfFear-Win64-Shipping	0	Layers of Fear
+LDAT	1	
+LeagueClientUxRender	1	
+left4dead	0	Left 4 Dead
+left4dead2	0	Left 4 Dead 2
+LegoHorizonAdventures-Win64-Shipping	0	Lego: Horizon Adventures
+LEGOSTARWARSSKYWALKERSAGA_DX11	0	Lego Star Wars Skywalker Saga
+lghub	1	
+LifeIsStrange	0	Life Is Strange
+likeadragon8	0	Like a Dragon: Infinite Wealth
+limbo	0	Limbo
+livelywpf	1	
+LivePreviewSurface	1	
+LockApp	1	
+LogiAiPromptBuilder	1	
+LogiOptionsMgr	1	
+logioptionsplus_agent	1	
+LogonUI	1	
+LolClient	0	League of Legends
+LosslessScaling	1	
+LOSTARK	0	Lost Ark
+LOTF2-Win64-Shipping	0	Lords of the Fallen
+Lowkey.gg	1	
+lync	1	
+M1-Win64-Shipping	0	The First Descendant
+MabinogiMobile	1	
+MadMax	0	Mad Max
+mafiadefinitiveedition	0	Mafia: Definitive Edition
+MafiaTheOldCountry	0	Mafia: The Old Country
+Magicka	0	Magicka
+Magpie	1	
+Malwarebytes	1	
+Maneater-Win64-Shipping	0	Maneater
+ManorLords-Win64-Shipping	0	Manor Lords
+Marvel-Win64-Shipping	0	Marvel Rivals
+MassEffect	0	Mass Effect
+MassEffect2	0	Mass Effect 2
+MassEffect3	0	Mass Effect 3
+MassEffectLauncher	1	
+ME3TweaksModManager	1	
+MechWarrior-Win64-Shipping	0	MechWarrior 5: Mercenaries
+Medal	1	
+MedalEncoder	1	
+MediathekView	1	
+Medieval_Dynasty-Win64-Shipping	0	Medieval Dynasty
+Medieval_Dynasty-WinGDK-Shipping	0	Medieval Dynasty
+Medium-Win64-Shipping	0	The Medium
+metro2033	0	Metro 2033
+MetroExodus	0	Metro Exodus
+MetroLL	0	Metro: Last Light
+mgs2_sse	0	Metal Gear Solid 2: Substance
+MGSDelta-Win64-Shipping	0	Metal Gear Solid Delta: Snake Eater
+MgsGroundZeroes	0	Metal Gear Solid V: Ground Zeroes
+mgsi	0	Metal Gear Solid
+mgsvtpp	0	Metal Gear Solid V: The Phantom Pain
+Microsoft.Media.Player	1	
+Microsoft.Notes	1	
+Microsoft.Photos	1	
+MicrosoftEdge	1	
+MicrosoftEdgeCP	1	
+MicrosoftSecurityApp	1	
+MilesMorales	0	Marvel's Spider-Man: Miles Morales
+minecraft	0	Minecraft
+Minecraft.Windows	0	Minecraft
+Minion	1	
+MiniSearchHost	1	
+mirrorsedge	0	Mirror's Edge
+MirrorsEdgeCatalyst	0	Mirror's Edge Catalyst
+MK10	0	Mortal Kombat X
+ModernWarfare	0	Call of Duty: Modern Warfare
+ModOrganizer	1	
+Monica	1	
+MonsterHunterWilds	0	Monster Hunter Wilds
+MonsterHunterWorld	0	Monster Hunter: World
+MoonMan-Win64-Shipping	0	Deliver Us The Moon
+morrowind	0	The Elder Scrolls III: Morrowind
+mpc-hc64	1	
+mpv	1	
+MQTT Explorer	1	
+msedge	1	
+msedgewebview2	1	
+MSI-Kombustor-x64	1	
+mspaint	1	
+ms-teams	1	
+mstsc	1	
+mwoclient	0	MechWarrior Online
+Myst-Win64-Shipping	0	Myst (2021)
+Nanoleaf Desktop	1	
+Napoleon	0	Napoleon: Total War
+nearby_share	1	
+Necromunda-Win64-Shipping	0	Necromunda: Hired Gun
+NeedForSpeedHeat	0	Need for Speed Heat
+Netmarble Launcher	1	
+NewWorld	0	New World
+NexonPlug	1	
+Nidhogg	0	Nidhogg
+NieRAutomata	0	NieR Automata
+Nik 6 Perspective	1	
+NINJAGAIDEN4-Steam	0	NINJA GAIDEN 4
+Nino2	0	Ni No Kuni 2: Revenant Kingdom
+NMS	0	No Man's Sky
+NordVPN	1	
+NoRestForTheWicked	0	No Rest For The Wicked
+NortonSecurity	1	
+NotEnoughAV1Encodes	1	
+Notepad	1	
+notepad++	1	
+nvCplUI	1	
+NVIDIA app	1	
+NVIDIA App	1	
+NVIDIA Broadcast	1	
+NVIDIA GeForce Experience	1	
+NVIDIA Overlay	1	
+NVIDIA Share	1	
+NZXT CAM	1	
+NZXT CAM Beta	1	
+O2-Win64-Shipping	0	Outcast - A New Beginning
+Oblivion	0	The Elder Scrolls IV: Oblivion
+OblivionRemastered-Win64-Shipping	0	Oblivion Remaster
+obs64	1	OBS Studio
+obs-browser-page	1	
+OCAT	1	
+OculusClient	1	
+OLGame	0	Outlast
+OliveClock	1	
+ONENOTE.EXE	1	
+onenoteim	1	
+OpenKneeboardApp	1	
+OpenOSRS	1	
+openxr-explorer	1	
+opera	1	
+Origin	1	
+OSBuddy	0	RuneScape
+OSLTT	1	
+Outlaws	0	Star Wars Outlaws
+OUTLOOK.EXE	1	
+OUTRIDERS-Win64-Shipping	0	Outriders
+overwatch	0	Overwatch
+OverwolfBrowser	1	
+PAD.Console.Host	1	
+PaintDotNet	1	Paint.Net
+PaintStudio.View	1	
+Palworld-Win64-Shipping	0	Palworld
+Pandoras_Box	1	
+Paradox Launcher	1	
+PatchMyPC-HomeUpdater	1	
+Path of Building	1	
+PathOfExile_x64Steam	0	Path of Exile
+PathOfExileSteam	0	Path of Exile 
+payday_win32_release	0	Payday
+payday2_win32_release	0	Payday 2
+pCARS	0	Project Cars
+pCARS3	0	Project Cars 3
+PCBS	0	PC Building Simulator
+PerfTune	1	
+Photo	1	
+PhotosApp	1	
+Photoshop	1	
+PillarsOfEternity	0	Pillars of Eternity
+PioneerGame	0	ARC Raiders
+PlagueIncEvolved	0	PlagueInc Evolved
+PlanetSide2_x64	0	PlanetSide 2
+planetside2_x86	0	PlanetSide 2
+PlanetZoo	0	Planet Zoo
+Playnite.DesktopApp	1	
+Plex	1	
+Plitch	1	
+pol	0	FINAL FANTASY XI
+portal2	0	Portal 2
+Portia	0	My Time At Portia
+Postman	1	
+PotPlayerMini64	1	
+PowerToys.ColorPickerUI	1	
+PowerToys.FancyZones	1	
+PowerToys.PowerLauncher	1	
+PowerToys.PowerRename	1	
+prboom-plus	0	Doom 1 RT Mod
+PresentMon	1	
+Project_Plague-Win64-Shipping	0	Wuchang: Fallen Feathers
+ProjectlsaSteam-Win64-Shipping	0	Lost Soul Aside
+ProjectN-Win64-Shipping	0	Ni no Kuni: Cross Worlds
+proven_ground_client	0	Conqueror's Blade
+Psychonauts2-Win64-Shipping	0	Psychonauts 2
+Psychonauts2-WinGDK-Shipping	0	Psychonauts 2
+pushbullet_client	1	
+pwsh	1	
+q2rtx	0	Quake II RTX
+QmlRenderer	1	
+quake1	0	Quake I
+quake2	0	Quake II
+quake3	0	Quake III
+QuantumBreak	0	Quantum Break
+QuickBoost	1	
+r5apex	0	Apex Legends
+r5apex_dx12	0	Apex Legends
+RaceHub™	1	
+RacelabApps	1	
+RadeonSettings	1	
+RadeonSoftware	1	
+Rage	0	RAGE
+RAGE2	0	RAGE 2
+RainbowSix	0	Rainbow Six Siege
+RainbowSix_Vulkan	0	Rainbow Six Siege (Vulkan)
+ramtest	1	
+Razer Central	1	
+Razer Synapse 3	1	
+RazerAppEngine	1	
+RazerAxon.Player	1	
+RazerCortex	1	
+RdClient.Windows	1	
+RDR	0	Red Dead Redemption
+RDR2	0	Red Dead Redemption 2
+re3	0	Resident Evil 3
+re4	0	Resident Evil 4
+re4demo	0	Resident Evil 4 Chainsaw Demo
+re8	0	Resident Evil Village
+ReadyFor	1	
+ReadyOrNot-Win64-Shipping	0	Ready Or Not
+Realm	0	Realm Royale
+RedAlert	0	Red Alert (OpenRA)
+REDlauncher	1	
+RelicCardinal	0	Age of Empires IV
+RelicCOH	0	Company of Heroes
+RelicCoH2	0	Company of Heroes 2
+RelicCoH3	0	Company of Heroes 3
+Remnant2-Win64-Shipping	0	Remnant 2
+render	1	
+ReShade_Setup_4.9.1	1	
+Resolve	1	
+reWASDUI	1	
+rFactor2	0	rFactor 2
+rift	0	Rift
+RiftApart	0	Ratchet & Clank: Rift Apart
+riftbreaker_win_release	0	The Riftbreaker
+RobloxPlayerBeta	1	
+RoboCopUnfinishedBusiness-Win64-Shipping	0	RoboCop: Unfinished Business
+RoboCop-Win64-Shipping	0	RoboCop Rogue City
+RocketLeague	0	Rocket League
+Rome2	0	Total War: Rome II
+ROTTR	0	Rise of the Tomb Raider
+rpi-imager	1	
+RSI Launcher	1	
+RTSS	1	
+RTX_Showcase-Win64-Shipping	0	Nvidia RTX Showcase Demo
+RustClient	0	Rust
+s1_mp64_ship	0	Call of Duty: Advanced Warfare
+SaintsRow_DX12	0	Saints Row
+SaintsRowIV	0	Saints Row IV
+SaintsRowTheThird_DX11	0	Saints Row 3
+Sam4	0	Serious Sam 4
+SandFall-Win64-Shipping	0	Clair Obscur: Expedition 33
+Satisfactory Mod Manager	1	
+SB-Win64-Shipping	0	Stellar Blade
+SC2_x64	0	Starcraft II
+scanapp	1	
+ScrcpyGui	1	
+ScreenClippingHost	1	
+ScreenSketch	1	
+ScriptedSandbox64	1	
+sc-tuner	1	
+SearchApp	1	
+SearchHost	1	
+SearchUI	1	
+seccenter	1	
+sekiro	0	Sekiro: Shadows Die Twice
+SekiroFpsUnlockAndMore_v1.2.5.2	1	
+SekiroFpsUnlockAndMore_v1.2.5.2-13-1-2-5-2-1604415043	1	
+ServiceHub.Host.CLR.x86	1	
+ServiceHub.ThreadedWaitDialog	1	
+setup	1	
+SF3ClientFinal	0	 SpellForce 3
+ShadowGambit_TCC	0	Shadow Gambit
+ShadowOfMordor	0	Middle-earth: Shadow of Mordor
+ShellExperienceHost	1	
+SHf-Win64-Shipping	0	Silent Hill f
+Shipping-ThiefGame	0	Thief
+Shogun2	0	Total War: Shogun II
+SHProto-Win64-Shipping	0	Silent Hill 2 Remake
+SideQuest	1	
+Sider	1	
+Siemens.Automation.Portal	1	
+Siemens.Simatic.PlcSim.Compact	1	
+Signal	1	
+SignalRgb	1	
+SimHubWPF	1	
+SimTrim	1	
+Siren-Win64-Shipping	0	Life is Strange: True Colors
+SKIF	1	
+skullandbones	0	Skull and Bones
+Skype	1	
+SkypeApp	1	Skype
+slack	1	
+sniper5_dx12	0	Sniper Elite 5
+SocialClubHelper	1	
+soffice.bin	1	
+SonsOfTheForest	0	Sons of The Forest
+sora_1st	0	
+SoTGame	0	Sea of Thieves
+SOTTR	0	Shadow of the Tomb Raider
+SoulcaliburVI	0	SoulCalibur VI
+SourceTree	1	
+sp22-cod	0	Call of Duty: Modern Warfare 2
+sp23-cod	0	Call of Duty: Modern Warfare III
+sp24-cod	0	Call of Duty: Black Ops 6
+SpacePop	1	
+Spark Desktop	1	
+Speedtest	1	
+Spider-Man	0	Marvel's Spider-Man Remastered
+Spotify	1	Spotify
+SquadGame	0	Squad
+SR-ClientRadio	1	
+Stalker2-Win64-Shipping	0	S.T.A.L.K.E.R. 2: Heart of Chornobyl
+StarCitizen	0	Star Citizen
+StarCitizen_Launcher	1	
+starcraft	0	Starcraft
+stardb-exporter	1	
+start_protected_game	1	
+StartMenuExperienceHost	1	
+starwarsbattlefront	0	Star Wars: Battlefront
+starwarsbattlefrontii	0	Star Wars Battlefront II
+starwarsjedifallenorder	0	Star Wars: Jedi Fallen Order
+starwarssquadrons	0	Star Wars: Squadrons
+steam	1	
+steamwebhelper	1	
+SteelSeriesGG	1	
+SteelSeriesGGClient	1	
+stellaris	0	Stellaris
+StorageExplorer	1	
+stormworks64	0	Stormworks: Build And Rescue
+Stranded_Deep	0	Stranded Deep
+StrangeBrigade_DX12	0	Strange Brigade (DX12)
+StrangeBrigade_Vulkan	0	Strange Brigade (Vulkan)
+Stray-Win64-Shipping	0	Stray
+StreamDeck	1	
+Streamlabs OBS	1	
+Subnautica	0	Subnautica
+SuperMeatBoy	0	Super Meat Boy
+Surfshark	1	
+svchost	1	
+SW3	0	Shadow Warrior 3
+swCefSubProc	1	
+swtor	0	Star Wars: The Old Republic
+SystemMechanic	1	
+SystemSettings	1	
+t2gp	1	
+t6sp	0	Call of Duty: Black Ops
+TabTip	1	
+Talos2-Win64-Shipping	0	The Talos Principle 2
+taskhostw	1	
+Taskmgr	1	
+tbs_browser	1	
+Teams	1	
+TeamViewer	1	TeamViewer
+TeamViewer_Desktop	1	
+teardown	0	Teardown
+Telegram	1	
+temp_2470489F9537935CBFF080C46C16D4C0	1	
+Tempest-Win64-Shipping	0	Tempest Rising
+Temtem	0	Temtem
+TERA	0	TERA
+teraboxunite	1	
+Terminator-Win64-Shipping	0	Terminator Resistance
+Terraria	0	Terraria
+TESV	0	The Elder Scrolls V: Skyrim
+TextInputHost	1	
+TheAlters-Win64-Shipping	0	The Alters
+TheAscent-Win64-Shipping	0	The Ascent
+TheCallistoProtocol-Win64-Shipping	0	The Callisto Protocol
+TheCrew	0	The Crew
+TheDivision2	0	The Division 2
+TheGreatCircle	0	Indiana Jones and the Great Circle
+TheLastCaseOfJMorley-Win64-Shipping	0	The Last Case of John Morley
+ThePed_Win_64	0	The Pedestrian
+ThermalConsole	1	
+TheWolfAmongUs	0	The Wolf Among Us
+Three_Kingdoms	0	Total War: Three Kingdoms
+thunderbird	1	
+TiberianDawn	0	TiberianDawn.exe
+TIDAL	1	
+Titanfall	0	Titanfall
+Titanfall2	0	Titanfall 2
+TKOM	0	Take On Mars
+tld	0	The Long Dark
+tll	0	Uncharted: The Lost Legacy
+tlou-i	0	The Last Of Us Part 1
+tlou-ii	0	The Last of Us Part II
+TLR.ex	0	The Last Remnant
+TmUnitedForever	0	Trackmania United Forever
+Tobii.EyeTracking.Portal.WPF	1	
+TombRaider	0	Tomb Raider
+TomTom MyDrive Connect	1	
+Torchlight	0	Torchlight
+Torchlight2	0	Torchlight 2
+Trackmania	0	Trackmania
+Transformice	1	
+trine	0	Trine
+Trine2_32bit	0	Trine 2
+trophi.ai	1	
+Troy	0	Total War Saga: Troy
+TrueImageMonitor	1	
+ts3client_win64	1	Teamspeak 3
+tslgame	0	Player Unknown's BattleGrounds
+TslGame	0	PUBG
+Twinkle Tray	1	
+u4	0	Uncharted 4: A Thief's End
+UEBS	0	Ultimate Epic Battle Simulator
+UGREEN NAS	1	
+UltiMaker-Cura	1	
+UnrealCEFSubProcess	1	
+UnrealEditor	1	
+UplayWebCore	1	
+UWPHook	1	
+valheim	0	Valheim
+VALORANT-Win64-Shipping	0	Valorant
+VaM	1	
+VaM_Updater	1	
+Vanguard	0	Call of Duty: Vanguard
+VarjoBase	1	
+VarjoCompositor	1	
+Vesktop	1	
+Viber	1	
+Video.UI	1	
+virtualdj	1	
+vivaldi	1	
+vlc	1	VLC Player
+Voicemod	1	
+Vortex	1	
+VRChat	1	
+vrmonitor	1	
+vrwebhelper	1	
+vs_installershell	1	
+VSCodium	1	
+wallpaper32	1	
+wallpaper64	1	
+Wand	1	
+Warcraft III	0	Warcraft III
+Warcraft Logs Uploader	1	
+Warframe	0	Warframe
+Warframe.x64	0	Warframe
+Warhammer	0	Total War: Warhammer
+Warhammer 40000 Space Marine 2 - Retail	0	Warhammer 40,000: Space Marine 2
+Warhammer3	0	Total War: Warhammer III (DX11)
+warp	1	
+watch_dogs	0	Watch Dogs
+WatchDogsLegion	0	Watch Dogs: Legion
+WaveLink	1	
+WeMod	1	
+wfica32	1	
+wfreerdp	1	
+wgc_renderer	1	
+wgc_renderer_host	1	
+WhatsApp	1	
+WindowsTerminal	0	
+WinStore.App	1	
+WINWORD.EXE	1	
+witcher3	0	The Witcher 3
+WizardWarsLauncher	0	Magicka Wizard Wars
+Wolcen	0	Wolcen: Lords of Mayhem
+WolfOldBlood_x64	0	Wolfenstein: The Old Blood
+Wonderlands	0	Tiny Tina's Wonderlands
+WorldOfGoo	0	World of Goo
+WorldOfTanks	0	World of Tanks
+WorldOfTanksEnCore	0	World Of Tanks EnCore
+WorldOfWarships64	0	World of Warships
+Wow	0	World of Warcraft
+Wow-64	0	World of Warcraft
+WoWSLauncher	0	World of Warships
+WowUp	1	
+WpfSurface	1	
+wsl2distromanager	1	
+WWAHost	1	
+wwzRetailEgs	0	World War Z
+x360ce	1	
+X3AP_n	0	X3: Albion Prelude
+X3TC	0	X3: Terran Conflict
+X4	0	X4: Foundations
+XboxApp	1	
+XboxPcApp	1	
+XComGame	0	XCOM: Enemy Unknown
+XDesProc	1	
+XRebirth	0	X Rebirth
+XRNeckSaferApp	1	
+XSplit.Core	1	
+XSplit.xbcbp	1	
+Y.Music	1	
+Youngblood_x64vk	0	Wolfenstein: Youngblood (Vulkan)
+YourPhone	1	
+youtube-music-desktop-app	1	
+Z1Analyzer	1	
+ZA4_dx12	0	Zomby Army 4: Dead War (DX12)
+ZA4_vulkan	0	Zomby Army 4: Dead War (Vulkan)
+ZenTimings	1	
+ZingangGame-Win64-Shipping	0	F.I.S.T. Forged In Shadow Torch

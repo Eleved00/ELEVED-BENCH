@@ -1,0 +1,284 @@
+<Window x:Class="ElevedBench.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="clr-namespace:ElevedBench.UI"
+        Title="ELEVED BENCH" Icon="/Assets/logo.ico" Width="1240" Height="780" MinWidth="1060" MinHeight="680"
+        WindowStartupLocation="CenterScreen" Background="Transparent" Foreground="{StaticResource Text}"
+        FontFamily="Segoe UI Variable Text, Segoe UI" FontSize="13" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
+  <WindowChrome.WindowChrome>
+    <WindowChrome CaptionHeight="42" ResizeBorderThickness="6" GlassFrameThickness="-1" UseAeroCaptionButtons="False"/>
+  </WindowChrome.WindowChrome>
+  <Grid x:Name="Root">
+    <Border x:Name="Backdrop">
+      <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#A8150D21" Offset="0"/><GradientStop Color="#B80A070F" Offset="1"/></LinearGradientBrush></Border.Background>
+    </Border>
+    <Border IsHitTestVisible="False"><Border.Background><RadialGradientBrush Center="0.5,-0.08" GradientOrigin="0.5,-0.08" RadiusX="0.7" RadiusY="0.38"><GradientStop Color="#8C844EB0" Offset="0"/><GradientStop Color="#00844EB0" Offset="1"/></RadialGradientBrush></Border.Background></Border>
+    <Border IsHitTestVisible="False"><Border.Background><RadialGradientBrush Center="1,1" GradientOrigin="1,1" RadiusX="0.4" RadiusY="0.48"><GradientStop Color="#5C844EB0" Offset="0"/><GradientStop Color="#00844EB0" Offset="1"/></RadialGradientBrush></Border.Background></Border>
+
+    <Grid>
+      <Grid.RowDefinitions><RowDefinition Height="42"/><RowDefinition/></Grid.RowDefinitions>
+      <Grid.ColumnDefinitions><ColumnDefinition Width="292"/><ColumnDefinition/></Grid.ColumnDefinitions>
+
+      <!-- title bar -->
+      <StackPanel Orientation="Horizontal" Margin="16,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False">
+        <Path Data="M4,20 V11 M10,20 V4 M16,20 V8 M22,20 V14" StrokeThickness="2.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Stretch="Uniform" Width="17" Height="16">
+          <Path.Stroke><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#CEA2EC" Offset="0"/><GradientStop Color="#6C4CB6" Offset="1"/></LinearGradientBrush></Path.Stroke>
+        </Path>
+        <TextBlock Text="ELEVED BENCH" FontWeight="SemiBold" FontSize="12.5" Margin="10,0,0,0" VerticalAlignment="Center"/>
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+        <Button Style="{StaticResource TitleBtn}" Click="OnMinimize" AutomationProperties.Name="Minimize"><Path Style="{StaticResource Icon}" Data="M1,6 H11"/></Button>
+        <Button Style="{StaticResource TitleBtn}" Click="OnMaximize" AutomationProperties.Name="Maximize"><Path x:Name="MaxIcon" Style="{StaticResource Icon}" Data="M2,2 H10 V10 H2 Z"/></Button>
+        <Button Style="{StaticResource TitleBtn}" Click="OnClose" Tag="#C42B3B" AutomationProperties.Name="Close"><Path Style="{StaticResource Icon}" Data="M2,2 L10,10 M10,2 L2,10"/></Button>
+      </StackPanel>
+
+      <!-- saved benchmarks -->
+      <ContentControl Grid.Row="1" Style="{StaticResource Panel}" Margin="16,4,6,16" Padding="12,12,8,12">
+        <DockPanel>
+          <Grid DockPanel.Dock="Top" Margin="6,0,4,0">
+            <TextBlock Style="{StaticResource H}" Text="Benchmarks"/>
+            <TextBlock x:Name="ListCount" Style="{StaticResource Hint}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+          </Grid>
+          <TextBlock x:Name="ListHint" DockPanel.Dock="Top" Style="{StaticResource Hint}" Margin="6,3,4,10"/>
+          <UniformGrid DockPanel.Dock="Bottom" Columns="2" Margin="0,8,4,0">
+            <Button Style="{StaticResource Btn}" Content="Import" Margin="0,0,4,0" Click="OnImport" ToolTip="Add a capture made with ELEVED BENCH or CapFrameX (.json)"/>
+            <Button Style="{StaticResource Btn}" Content="Open folder" Margin="4,0,0,0" Click="OnOpenFolder"/>
+          </UniformGrid>
+          <ListBox x:Name="Benchmarks" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" SelectionMode="Multiple" PreviewKeyDown="OnBenchmarkKey">
+            <ListBox.ItemContainerStyle>
+              <Style TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                <EventSetter Event="PreviewMouseLeftButtonDown" Handler="OnBenchmarkClick"/>
+                <Setter Property="IsSelected" Value="{Binding IsActive, Mode=OneWay}"/>
+              </Style>
+            </ListBox.ItemContainerStyle>
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Grid>
+                  <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                  <Border Width="4" CornerRadius="2" Margin="0,2,9,2" Background="{Binding Swatch}" Visibility="{Binding SwatchVisibility}"/>
+                  <StackPanel Grid.Column="1">
+                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock Text="{Binding Subtitle}" Style="{StaticResource Hint}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Margin="0,2,0,0"/>
+                  </StackPanel>
+                  <Button x:Name="Del" Grid.Column="2" Style="{StaticResource TitleBtn}" Width="24" Height="24" Visibility="Hidden" Click="OnDelete" ToolTip="Move to the Recycle Bin" AutomationProperties.Name="Delete"><Path Style="{StaticResource Icon}" Width="9" Height="9" Data="M1,1 L8,8 M8,1 L1,8"/></Button>
+                </Grid>
+                <DataTemplate.Triggers><DataTrigger Binding="{Binding IsMouseOver, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True"><Setter TargetName="Del" Property="Visibility" Value="Visible"/></DataTrigger></DataTemplate.Triggers>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </DockPanel>
+      </ContentControl>
+
+      <Grid Grid.Row="1" Grid.Column="1" Margin="6,4,16,16">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+        <Border HorizontalAlignment="Left" CornerRadius="9" Background="{StaticResource Well}" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="3" Margin="0,0,0,10">
+          <StackPanel Orientation="Horizontal">
+            <RadioButton x:Name="TabRecord" Style="{StaticResource Seg}" GroupName="Tab" Content="Record" Checked="OnTab"/>
+            <RadioButton x:Name="TabComparison" Style="{StaticResource Seg}" GroupName="Tab" Content="Comparison" Checked="OnTab" Margin="2,0"/>
+            <RadioButton x:Name="TabAnalysis" Style="{StaticResource Seg}" GroupName="Tab" Content="Analysis" Checked="OnTab"/>
+          </StackPanel>
+        </Border>
+        <StackPanel x:Name="MiniStatus" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,4,10" Visibility="Collapsed">
+          <Ellipse Width="8" Height="8" Fill="#E5484D" Margin="0,0,8,0"/><TextBlock x:Name="MiniStatusText" Foreground="{StaticResource Text2}"/>
+        </StackPanel>
+
+        <!-- RECORD -->
+        <Grid x:Name="PageRecord" Grid.Row="1" Visibility="Collapsed">
+          <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="12"/><ColumnDefinition Width="330"/></Grid.ColumnDefinitions>
+          <ContentControl Style="{StaticResource Panel}" Padding="22,20">
+            <DockPanel>
+              <StackPanel DockPanel.Dock="Top">
+                <TextBlock Style="{StaticResource H}" Text="Duration"/>
+                <TextBlock Style="{StaticResource Hint}" Text="Seconds to record. 0 records until you stop it." Margin="0,3,0,10"/>
+                <StackPanel x:Name="DurationRow" Orientation="Horizontal">
+                  <TextBox x:Name="Seconds" Width="84" Height="34" FontSize="15" MaxLength="6" TextChanged="OnSecondsChanged" AutomationProperties.Name="Duration in seconds"/>
+                  <TextBlock Text="s" Foreground="{StaticResource Muted}" VerticalAlignment="Center" Margin="8,0,16,0"/>
+                  <Border CornerRadius="9" Background="{StaticResource Well}" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="3">
+                    <StackPanel x:Name="Presets" Orientation="Horizontal"/>
+                  </Border>
+                </StackPanel>
+                <TextBlock Style="{StaticResource H}" Text="Start / stop key" Margin="0,22,0,0"/>
+                <TextBlock Style="{StaticResource Hint}" Text="Works while you are in game. Click to change it." Margin="0,3,0,10"/>
+                <Button x:Name="HotkeyButton" Style="{StaticResource Btn}" MinWidth="120" HorizontalAlignment="Left" Click="OnRebind"/>
+              </StackPanel>
+
+              <StackPanel DockPanel.Dock="Bottom">
+                <Grid Height="30" Margin="0,8,0,8">
+                  <TextBlock x:Name="Status" Foreground="{StaticResource Text2}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,130,0"/>
+                  <TextBlock x:Name="Clock" Style="{StaticResource Big}" HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="20"/>
+                </Grid>
+                <Border Height="4" CornerRadius="2" Background="{StaticResource Well}" Margin="0,0,0,14"><Border x:Name="Progress" CornerRadius="2" Background="{StaticResource Lilac}" HorizontalAlignment="Left" Width="0"/></Border>
+                <Button x:Name="StartButton" Style="{StaticResource Btn}" Height="46" FontSize="14.5" Background="{StaticResource Primary}" Click="OnStartStop"/>
+              </StackPanel>
+
+              <DockPanel Margin="0,22,0,0">
+                <TextBlock DockPanel.Dock="Top" Style="{StaticResource H}" Text="Game"/>
+                <TextBlock x:Name="GameHint" DockPanel.Dock="Top" Style="{StaticResource Hint}" Margin="0,3,0,8"/>
+                <Border CornerRadius="9" Background="{StaticResource Well}" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="6">
+                  <ListBox x:Name="Games" SelectionChanged="OnGameSelected">
+                    <ListBox.ItemTemplate><DataTemplate><DockPanel>
+                      <TextBlock DockPanel.Dock="Right" Text="{Binding Pid, StringFormat=PID {0}}" Style="{StaticResource Hint}" VerticalAlignment="Center"/>
+                      <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                    </DockPanel></DataTemplate></ListBox.ItemTemplate>
+                  </ListBox>
+                </Border>
+              </DockPanel>
+            </DockPanel>
+          </ContentControl>
+
+          <Grid Grid.Column="2">
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="12"/><RowDefinition/></Grid.RowDefinitions>
+            <ContentControl Style="{StaticResource Panel}" Padding="18,16">
+              <StackPanel>
+                <TextBlock Style="{StaticResource H}" Text="Your build"/>
+                <ItemsControl x:Name="MyBuild" Margin="0,8,0,0" ItemTemplate="{DynamicResource BuildRow}"/>
+              </StackPanel>
+            </ContentControl>
+            <ContentControl Grid.Row="2" Style="{StaticResource Panel}" Padding="18,16">
+              <Grid>
+                <StackPanel x:Name="LastEmpty">
+                  <TextBlock Style="{StaticResource H}" Text="Last benchmark"/>
+                  <TextBlock Style="{StaticResource Hint}" Margin="0,6,0,0" Text="The result appears here as soon as the recording ends, and is saved in the list on the left."/>
+                </StackPanel>
+                <DockPanel x:Name="LastResult" Visibility="Collapsed">
+                  <StackPanel DockPanel.Dock="Top">
+                    <TextBlock x:Name="LastTitle" Style="{StaticResource H}" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock x:Name="LastSub" Style="{StaticResource Hint}" Margin="0,3,0,0"/>
+                    <TextBlock Text="Average" Style="{StaticResource Hint}" Margin="0,14,0,0"/><TextBlock x:Name="LastAvg" Style="{StaticResource Big}"/>
+                    <UniformGrid Columns="2" Margin="0,8,0,0">
+                      <StackPanel><TextBlock Text="1% low average" Style="{StaticResource Hint}"/><TextBlock x:Name="LastLow1" Style="{StaticResource Big}" FontSize="19"/></StackPanel>
+                      <StackPanel><TextBlock Text="0.1% low average" Style="{StaticResource Hint}"/><TextBlock x:Name="LastLow01" Style="{StaticResource Big}" FontSize="19"/></StackPanel>
+                    </UniformGrid>
+                  </StackPanel>
+                  <Button DockPanel.Dock="Bottom" Style="{StaticResource Btn}" Content="Open in Analysis" Margin="0,8,0,0" Click="OnOpenLast"/>
+                  <ui:LineChart x:Name="LastChart" Margin="-14,10,-8,0"/>
+                </DockPanel>
+              </Grid>
+            </ContentControl>
+          </Grid>
+        </Grid>
+
+        <!-- COMPARISON -->
+        <ContentControl x:Name="PageComparison" Grid.Row="1" Visibility="Collapsed" Style="{StaticResource Panel}" Padding="14,12">
+          <DockPanel>
+            <Grid DockPanel.Dock="Top" Margin="8,0,2,10">
+              <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+              <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+              <TextBlock x:Name="ComparisonTitle" Style="{StaticResource H}" VerticalAlignment="Center"/>
+              <StackPanel x:Name="MetricsPicker" Grid.Row="1" Grid.ColumnSpan="2" Margin="0,6,0,0" Orientation="Horizontal">
+                <ComboBox x:Name="Metric1" Width="172" Tag="{StaticResource BarAverage}" SelectionChanged="OnMetricPicked" AutomationProperties.Name="First bar"/>
+                <ComboBox x:Name="Metric2" Width="172" Tag="{StaticResource BarLow1}" SelectionChanged="OnMetricPicked" AutomationProperties.Name="Second bar"/>
+                <ComboBox x:Name="Metric3" Width="172" Tag="{StaticResource BarLow01}" SelectionChanged="OnMetricPicked" AutomationProperties.Name="Third bar"/>
+              </StackPanel>
+              <Border Grid.Column="1" CornerRadius="9" Background="{StaticResource Well}" BorderBrush="{StaticResource Line}" BorderThickness="1" Padding="3">
+                <StackPanel Orientation="Horizontal">
+                  <RadioButton x:Name="ModeBars" Style="{StaticResource Seg}" GroupName="Mode" Content="Bars" Height="24" IsChecked="True" Checked="OnMode"/>
+                  <RadioButton x:Name="ModeFps" Style="{StaticResource Seg}" GroupName="Mode" Content="FPS line" Height="24" Checked="OnMode"/>
+                  <RadioButton x:Name="ModeFrametime" Style="{StaticResource Seg}" GroupName="Mode" Content="Frametime" Height="24" Checked="OnMode"/>
+                </StackPanel>
+              </Border>
+            </Grid>
+            <Grid>
+              <ScrollViewer x:Name="BarsView" VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="ComparisonRows">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                      <Border BorderBrush="{StaticResource Line}" BorderThickness="0,1,0,0" Padding="8,14,8,14">
+                        <Grid>
+                          <Grid.ColumnDefinitions><ColumnDefinition Width="0.7*" MinWidth="292" MaxWidth="360"/><ColumnDefinition Width="1.6*"/></Grid.ColumnDefinitions>
+                          <StackPanel Margin="0,0,18,0" VerticalAlignment="Center">
+                            <TextBlock Text="{Binding Title}" ToolTip="{Binding Title}" FontSize="15" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                            <TextBlock Margin="0,2,0,7"><Run Text="{Binding ResolutionText, Mode=OneTime}" Foreground="{StaticResource Text2}"/><Run Text="{Binding DateText, Mode=OneTime}" Foreground="{StaticResource Muted}" FontSize="11.5"/></TextBlock>
+                            <ItemsControl ItemsSource="{Binding Build}" ItemTemplate="{DynamicResource BuildRowCompact}"/>
+                          </StackPanel>
+                          <ItemsControl Grid.Column="1" ItemsSource="{Binding Bars}" ItemTemplate="{DynamicResource MetricBar}" VerticalAlignment="Center"/>
+                        </Grid>
+                      </Border>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+              </ScrollViewer>
+              <DockPanel x:Name="LinesView" Visibility="Collapsed">
+                <ItemsControl x:Name="LineKeys" DockPanel.Dock="Bottom" Margin="8,8,8,0">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                      <DockPanel Margin="0,4,0,4">
+                        <Border Width="18" Height="4" CornerRadius="2" Background="{Binding Swatch}" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                        <TextBlock VerticalAlignment="Center" TextTrimming="CharacterEllipsis" ToolTip="{Binding BuildText}"><Run Text="{Binding Title, Mode=OneTime}" FontWeight="SemiBold"/><Run Text="{Binding Details, Mode=OneTime}" Foreground="{StaticResource Text2}" FontSize="12"/><Run Text="{Binding BuildText, Mode=OneTime}" Foreground="{StaticResource Muted}" FontSize="11.5"/></TextBlock>
+                      </DockPanel>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <ui:LineChart x:Name="ComparisonChart"/>
+              </DockPanel>
+              <TextBlock x:Name="ComparisonEmpty" Style="{StaticResource Hint}" FontSize="13" HorizontalAlignment="Center" VerticalAlignment="Center" Text="Click the benchmarks on the left to compare them here."/>
+            </Grid>
+          </DockPanel>
+        </ContentControl>
+
+        <!-- ANALYSIS -->
+        <Grid x:Name="PageAnalysis" Grid.Row="1" Visibility="Collapsed">
+          <ContentControl x:Name="AnalysisEmpty" Style="{StaticResource Panel}"><TextBlock Style="{StaticResource Hint}" FontSize="13" HorizontalAlignment="Center" VerticalAlignment="Center" Text="Click a benchmark on the left to analyse it."/></ContentControl>
+          <Grid x:Name="AnalysisBody" Visibility="Collapsed">
+            <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="12"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+            <ContentControl Style="{StaticResource Panel}" Padding="14,12">
+              <DockPanel>
+                <Grid DockPanel.Dock="Top" Margin="6,0,6,8">
+                  <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                  <StackPanel>
+                    <TextBlock x:Name="AnalysisTitle" Style="{StaticResource H}" FontSize="16" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock x:Name="AnalysisSub" Foreground="{StaticResource Text2}" FontSize="12" Margin="0,3,0,0" TextTrimming="CharacterEllipsis"/>
+                    <TextBlock x:Name="AnalysisBuild" Style="{StaticResource Hint}" Margin="0,3,0,0"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="1" VerticalAlignment="Bottom" Margin="16,0,0,0">
+                    <StackPanel Orientation="Horizontal"><Border Width="14" Height="3" CornerRadius="1.5" Background="#A86BE0" Margin="0,0,8,0"/><TextBlock Text="Frametime" Foreground="{StaticResource Text2}" FontSize="12"/></StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,4,0,0"><Border x:Name="LatencyKey" Width="14" Height="3" CornerRadius="1.5" Background="#1FA67A" Margin="0,0,8,0"/><TextBlock x:Name="LatencyText" Foreground="{StaticResource Text2}" FontSize="12"/></StackPanel>
+                  </StackPanel>
+                </Grid>
+                <ui:LineChart x:Name="AnalysisChart"/>
+              </DockPanel>
+            </ContentControl>
+            <ContentControl Grid.Row="2" Style="{StaticResource Panel}" Padding="20,14">
+              <StackPanel>
+                <ItemsControl x:Name="MetricGrid">
+                  <ItemsControl.ItemsPanel><ItemsPanelTemplate><UniformGrid Columns="6"/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                      <StackPanel Margin="0,0,8,11">
+                        <TextBlock Text="{Binding Name}" Style="{StaticResource Hint}" TextWrapping="NoWrap"/>
+                        <TextBlock Margin="0,1,0,0"><Run Text="{Binding Fps, Mode=OneTime}" FontSize="17" FontWeight="SemiBold" Foreground="White"/><Run Text=" FPS" FontSize="11" Foreground="{StaticResource Muted}"/></TextBlock>
+                        <TextBlock Text="{Binding Ms}" FontSize="11.5" Foreground="{StaticResource Text2}"/>
+                      </StackPanel>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <Grid x:Name="SmoothBar" Height="8" Margin="0,2,0,8"/>
+                <StackPanel Orientation="Horizontal">
+                  <Ellipse Width="8" Height="8" Fill="#6C4CB6" Margin="0,0,7,0"/><TextBlock x:Name="SmoothText" Foreground="{StaticResource Text2}" FontSize="12" Margin="0,0,22,0"/>
+                  <Ellipse Width="8" Height="8" Fill="#D0822A" Margin="0,0,7,0"/><TextBlock x:Name="LowText" Foreground="{StaticResource Text2}" FontSize="12" Margin="0,0,22,0"/>
+                  <Ellipse Width="8" Height="8" Fill="#E5484D" Margin="0,0,7,0"/><TextBlock x:Name="StutterText" Foreground="{StaticResource Text2}" FontSize="12"/>
+                </StackPanel>
+              </StackPanel>
+            </ContentControl>
+          </Grid>
+        </Grid>
+      </Grid>
+    </Grid>
+  </Grid>
+  <Window.Resources>
+    <DataTemplate x:Key="BuildRow">
+      <StackPanel Margin="0,0,0,8"><TextBlock Text="{Binding Key}" Style="{StaticResource Hint}"/><TextBlock Text="{Binding Value}" FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,1,0,0"/></StackPanel>
+    </DataTemplate>
+    <DataTemplate x:Key="BuildRowCompact">
+      <Grid Margin="0,0,0,2"><Grid.ColumnDefinitions><ColumnDefinition Width="44"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <TextBlock Text="{Binding Key}" Style="{StaticResource Hint}"/><TextBlock Grid.Column="1" Text="{Binding Value}" ToolTip="{Binding Value}" FontSize="12" Foreground="{StaticResource Text2}" TextTrimming="CharacterEllipsis"/>
+      </Grid>
+    </DataTemplate>
+    <DataTemplate x:Key="MetricBar">
+      <Grid Height="25" Margin="0,2,72,2" ToolTip="{Binding Tip}" Background="Transparent">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="{Binding Filled, Mode=OneTime}"/><ColumnDefinition Width="{Binding Rest, Mode=OneTime}"/></Grid.ColumnDefinitions>
+        <Border CornerRadius="6" Background="{Binding Fill, Mode=OneTime}" BorderBrush="{StaticResource BarEdge}" BorderThickness="1" MinWidth="6"/>
+        <Border CornerRadius="6" Background="{StaticResource BarSheen}"/>
+        <TextBlock Grid.Column="1" Text="{Binding Text, Mode=OneTime}" FontSize="15" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,0,-72,0"/>
+      </Grid>
+    </DataTemplate>
+  </Window.Resources>
+</Window>
