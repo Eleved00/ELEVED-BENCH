@@ -1,6 +1,6 @@
 # ELEVED BENCH
 
-Lightweight frametime benchmark.
+A very light benchmark tool that guarantees 100% accuracy with less performance losing
 
 - Download `ElevedBench.exe` from Releases and run it from any folder: it is a single file and nothing has to be installed.
 - Windows 10 (1903 or later) or 11, 64-bit: it uses the .NET Framework 4.8 included in Windows. Administrator rights are needed by PresentMon, which reads the frame events of Windows.
